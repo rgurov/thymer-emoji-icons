@@ -4,15 +4,12 @@ A lightweight [Thymer](https://thymer.com) Global App Plugin that lets you use a
 
 ![Thymer Emoji Icons demo](Assets/demo.gif)
 
-## Features
+## Usage
 
-- **One gesture for everything:** `Option` (`Alt` on Windows/Linux) + click any item in the sidebar — collection, folder, virtual folder, or page — to open the emoji picker.
-- **Full Unicode library (1,923 emojis):** Browse 9 standard categories (`Objects`, `Smileys & Emotion`, `People & Body`, `Animals & Nature`, `Food & Drink`, `Travel & Places`, `Activities`, `Symbols`, `Flags`) or search across all emojis by English name.
-- **Paste any system emoji:** Press `Ctrl+Cmd+Space` (macOS) or `Win+.` (Windows) in the search input and hit `Enter` to use any custom emoji or skin-tone variant.
-- **Automatic title emoji extraction:** Items whose titles already start with an emoji (e.g. `💵 Finance`, `🇯🇵 Japan`) or numbered project titles (`009 🇪🇸 Learn Spanish`) automatically place that emoji in the icon slot instead of showing a duplicate monochrome icon next to it.
-- **Works with Dumb Folders:** Replaces folder header icons cleanly in both the expanded sidebar and the collapsed icon rail / flyouts without fighting `Dumb Folders` DOM updates.
-- **Synced across devices:** Icon assignments are stored in the plugin's own configuration (`custom.emojiIcons`) and mirrored to `localStorage` with a revision timestamp.
-- **Reversible:** Click **Reset** in the picker (or disable the plugin) to restore Thymer's default Tabler icons.
+- **Set or change an icon:** Hold `Option` (`Alt` on Windows/Linux) and click any collection, folder, virtual folder, or page in the sidebar to open the emoji picker.
+- **Find or paste any emoji:** Browse 9 categories, type an English keyword (e.g. `rocket`, `book`, `japan`, `money`) to search all 1,923 emojis, or paste any system emoji (`Ctrl+Cmd+Space` on macOS / `Win+.` on Windows) and press `Enter`.
+- **Reset to default:** Open the picker on an item and click **Reset** to restore Thymer's default icon.
+- **Automatic from title:** Start any page or Choice folder title with an emoji (e.g. `🚀 Business`, `🇯🇵 Japan`) or a numbered prefix (`009 🇪🇸 Learn Spanish`) and it will automatically appear in the icon slot.
 
 ## Installation
 
@@ -36,16 +33,17 @@ To receive future releases, open **Plugins → Check for updates**. Your saved e
 
 > **Note:** Do not leave Hot Reload enabled for daily use — it is a development feature and can prevent plugin configuration changes from persisting cleanly.
 
-## Usage
+## Features
 
-- **Set or change an emoji:** Hold `Option` (`Alt`) and click any collection, folder, virtual folder, or page in the sidebar.
-- **Search:** Type any English keyword (e.g. `rocket`, `book`, `japan`, `money`) to search across all 1,923 emojis.
-- **Reset to default:** Open the picker on an item and click **Reset**.
-- **Automatic from title:** Prefix any page or Choice folder with an emoji (e.g. `🚀 Business`) and the plugin will render it directly in the icon slot.
+- **One gesture for everything:** `Option` / `Alt` + click works on collections, pages, virtual `Nest by Property` folders, and [Dumb Folders](https://github.com/parham-shafti/thymer-dumb-folders).
+- **Full Unicode library (1,923 emojis):** 9 standard categories (`Objects`, `Smileys & Emotion`, `People & Body`, `Animals & Nature`, `Food & Drink`, `Travel & Places`, `Activities`, `Symbols`, `Flags`) with instant English keyword search.
+- **Works with Dumb Folders:** Replaces folder header icons cleanly in both the expanded sidebar and the collapsed icon rail / flyouts without fighting `Dumb Folders` DOM updates.
+- **Synced across devices:** Icon assignments are stored in the plugin's own configuration (`custom.emojiIcons`) and mirrored to `localStorage` with a revision timestamp.
+- **Non-destructive:** Your underlying Thymer records, titles, and built-in icon properties are never modified — disabling the plugin restores default icons immediately.
 
 ## How it works
 
-Thymer's built-in icon system only accepts Tabler icon class names (`ti-*`). This plugin uses a lightweight `MutationObserver` scoped to `.sidebar` to swap the rendered icon glyph with your chosen emoji and suppress the underlying `::before` Tabler glyph via CSS (`[data-emj-applied]::before { display: none }`). Your underlying Thymer records, titles, and built-in icon properties are never modified.
+Thymer's built-in icon system only accepts Tabler icon class names (`ti-*`). This plugin uses a lightweight `MutationObserver` scoped to `.sidebar` to swap the rendered icon glyph with your chosen emoji and suppress the underlying `::before` Tabler glyph via CSS (`[data-emj-applied]::before { display: none }`).
 
 ## License
 
