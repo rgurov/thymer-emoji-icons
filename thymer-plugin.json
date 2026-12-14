@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "id": "rgurov.thymer-emoji-icons",
+  "name": "Emoji Icons",
+  "author": "Roman Gurov",
+  "version": "1.0.0",
+  "type": "global",
+  "description": "Use native Unicode emojis as icons for Thymer collections, folders (including Dumb Folders), virtual folders, and pages. Option/Alt+Click any sidebar item to pick from 1,900+ searchable emojis.",
+  "homepage": "https://github.com/rgurov/thymer-emoji-icons",
+  "screenshot": "Assets/demo.gif",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}

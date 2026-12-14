@@ -2,6 +2,8 @@
 
 A lightweight [Thymer](https://thymer.com) Global App Plugin that lets you use any native Unicode emoji as an icon for collections, pages, virtual `Nest by Property` folders, and [Dumb Folders](https://github.com/parham-shafti/thymer-dumb-folders) in the sidebar.
 
+![Thymer Emoji Icons demo](Assets/demo.gif)
+
 ## Features
 
 - **One gesture for everything:** `Option` (`Alt` on Windows/Linux) + click any item in the sidebar — collection, folder, virtual folder, or page — to open the emoji picker.
@@ -14,13 +16,25 @@ A lightweight [Thymer](https://thymer.com) Global App Plugin that lets you use a
 
 ## Installation
 
-1. In Thymer, open the Command Palette (`Cmd+P` / `Ctrl+P`), run **Plugins**, and click **Create Plugin** under **Global Plugins**.
-2. Open the plugin's code editor (**Edit as Code** if you see the settings view).
-3. In the **Custom Code** tab, paste the contents of [`plugin.js`](plugin.js).
-4. In the **Configuration** tab, paste the contents of [`plugin.json`](plugin.json).
-5. Click **Save** and reload the workspace (`Cmd+R` / `Ctrl+R`).
+### Install from URL (Recommended)
 
-> **Note:** Do not enable Hot Reload for daily use — it is a development feature and can prevent plugin configuration changes from persisting cleanly.
+1. In Thymer, open **Settings → Plugins** (or run **Plugins** from the Command Palette `Cmd+P` / `Ctrl+P`).
+2. Click **Add plugin → Install from URL**.
+3. Paste the repository URL:
+   ```text
+   https://github.com/rgurov/thymer-emoji-icons
+   ```
+4. Click **Load Plugin**, review the details, and confirm installation (**Install**, or **Open Draft → Preview → Save**).
+
+To receive future releases, open **Plugins → Check for updates**. Your saved emoji assignments are preserved across updates.
+
+### Manual installation
+
+1. Open **Plugins → Add plugin → Create a plugin** under **Global Plugins**.
+2. Paste [`plugin.js`](plugin.js) into **Custom Code** and [`plugin.json`](plugin.json) into **Configuration**.
+3. Click **Preview → Save** and reload the workspace (`Cmd+R` / `Ctrl+R`).
+
+> **Note:** Do not leave Hot Reload enabled for daily use — it is a development feature and can prevent plugin configuration changes from persisting cleanly.
 
 ## Usage
 

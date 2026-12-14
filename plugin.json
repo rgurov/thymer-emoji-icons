@@ -3,5 +3,6 @@
 	"version": "1.0.0",
 	"name": "Emoji Icons",
 	"icon": "ti-mood-smile",
-	"description": "Use native Unicode emojis as icons for Thymer collections, folders (including Dumb Folders), virtual folders, and pages. Option/Alt+Click any sidebar item to pick from 1,900+ searchable emojis."
+	"description": "Use native Unicode emojis as icons for Thymer collections, folders (including Dumb Folders), virtual folders, and pages. Option/Alt+Click any sidebar item to pick from 1,900+ searchable emojis.",
+	"custom": {}
 }
